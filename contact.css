@@ -1,0 +1,159 @@
+
+/* Main heading */
+h1 {
+    font-size: 60px;
+    font-family: "Brush Script MT", cursive;
+    font-weight: lighter;
+    color: rgb(35, 3, 43);
+    text-align: center;
+}
+
+/* Body */
+body {
+    font-size: 22px;
+    background-color: rgb(255, 247, 249);
+}
+
+/* Main container */
+form {
+    width: 85%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.75);
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(98, 7, 151, 0.2);
+    box-sizing: border-box;
+}
+
+/* Form labels */
+label {
+    display: block;
+    font-size: 24px;
+    font-family: Perpetua, Baskerville, "Big Caslon",
+        "Palatino Linotype", Palatino, serif;
+    color: rgb(151, 7, 120);
+    margin: 15px 0 8px;
+}
+
+/* Input fields */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    border: 2px solid purple;
+    border-radius: 10px;
+    background-color: rgba(253, 252, 208, 0.66);
+    box-sizing: border-box;
+}
+
+/* Text area */
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* When user clicks a field */
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid rgb(151, 7, 120);
+}
+
+/* Submit button */
+button {
+    font-size: 24px;
+    padding: 12px 25px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: purple;
+    background-color: rgba(253, 252, 208, 0.85);
+    border: 2px solid purple;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+    color: rgb(255, 241, 88);
+    background-color: purple;
+    transform: translateY(-3px);
+}
+
+/* JavaScript error message */
+#error {
+    color: red;
+    font-size: 18px;
+}
+
+/* Tablet screens */
+@media screen and (min-width: 600px) and (max-width: 1024px) {
+    form {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    label {
+        font-size: 22px;
+    }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 599px) {
+    form {
+        width: 95%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    label {
+        font-size: 20px;
+    }
+
+    input, select, textarea {
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 20px;
+    }
+}
+
+/* Navigation Flexbox */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+/* Navigation links */
+nav a {
+    font-size: 24px;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    color: purple;
+    background-color: rgba(253, 252, 208, 0.85);
+    border-radius: 10px;
+
+    /* CSS transition */
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+    color: rgb(255, 241, 88);
+    background-color: purple;
+    transform: translateY(-3px);
+}

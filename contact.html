@@ -1,1 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<main>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Main.html">Main</a>
+        <a href="About.html">About</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</main>
+<body>
 
+    <h1>Contact Us</h1>
+
+    <form id="contactForm">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"
+               required minlength="2">
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email"
+               required>
+        <br><br>
+
+        <label for="service">Service:</label>
+        <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option value="hair">Hair</option>
+            <option value="nails">Nails</option>
+            <option value="makeup">Makeup</option>
+            <option value="other">Other</option>
+        </select>
+        <br><br>
+
+        <label for="inquiry">Inquiry Type:</label>
+        <select id="inquiry" name="inquiry" required>
+            <option value="">Choose an inquiry</option>
+            <option value="booking">Booking</option>
+            <option value="product">Product Recommendations</option>
+            <option value="general">General Questions</option>
+        </select>
+        <br><br>
+
+        <label for="details">Additional Details:</label>
+        <textarea id="details" name="details"
+                  required></textarea>
+
+        <p id="error"></p>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <script src="contact.js"></script>
+
+</body>
+</html>
